@@ -1,73 +1,24 @@
-# React + TypeScript + Vite
+# redheadesign
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Портфолио Федора Светлова. Основано на форке [Darlingfxx02/portfolio](https://github.com/Darlingfxx02/portfolio). Сохранены визуальные токены, композиция профиля, навигация, нижняя панель и поведение переключателя языков. Контент, фото, кейсы, ссылки и резюме заменены.
 
-Currently, two official plugins are available:
+## Разработка
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Node.js 24+, pnpm 11.
 
-## React Compiler
+pnpm install --frozen-lockfile
+pnpm dev
+pnpm build
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Контент: src/data/portfolio.ts и src/data/profile.ts. Разделы: главная, работы, кейсы, инструменты, обо мне.
 
-## Expanding the ESLint configuration
+## Публикация
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Главная: https://redheadesign.ru. Dresser: https://redheadesign.ru/dresser.
+GitHub хранит исходники портфолио. Существующий Sites-проект объединяет эту сборку с Dresser и его MCP. Приватные исходники Dresser в публичный форк не входят.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Материалы
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Публичные факты сверены с актуальным профилем HR Assist. Изображения взяты из собственного прежнего портфолио redheadesign.super.site. АТБ закрыт NDA; Газоны Канады содержит явную заглушку для отсутствующих скриншотов. В проект не перенесены переписки, зарплатные ожидания и внутренние данные HR Assist.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Портрет обработан через Image Generation; видео создано в Strophe / MiniMax H3 Max. Официальные логотипы: public/logos/sources.json. Знак Газонов Канады — нейтральная иллюстрация. При prefers-reduced-motion показывается статичный портрет.

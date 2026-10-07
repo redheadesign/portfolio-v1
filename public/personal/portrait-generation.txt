@@ -1,0 +1,3 @@
+Portrait: original photograph of Fedor Svetlov, pure black studio backdrop, exact identity and eyeglasses preserved; background edited with Image Generation.
+Final video: Strophe / MiniMax H3 Max, 1080p, same first and last reference image. Visible breathing, slight shoulder shift and head tilt, restrained smile, slow right-eye wink. Generation ed53d0e2-5395-47cf-b07d-650be1a3b331.
+Web delivery: FFmpeg, speed 1/1.4, 960px, H.264, 30fps, no sound, faststart.

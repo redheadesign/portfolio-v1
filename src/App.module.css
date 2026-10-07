@@ -85,3 +85,5 @@
     animation: none;
   }
 }
+
+@media(max-width:560px){.page{padding-top:94px}.homeScreen{min-height:calc(100svh - 94px)}}

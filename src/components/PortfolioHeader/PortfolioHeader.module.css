@@ -131,3 +131,6 @@
     max-width: none;
   }
 }
+
+@media(max-width:560px){.header{height:94px;padding:53px 12px 14px;justify-content:center;background:linear-gradient(180deg,#000 85%,transparent)}.language{top:15px;left:12px}.nav{justify-content:space-between;gap:12px;max-width:450px}.tab{font-size:12px;line-height:1.6}}
+@media(max-width:360px){.nav{gap:10px}.tab{font-size:11px}}

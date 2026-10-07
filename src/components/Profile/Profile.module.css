@@ -163,3 +163,11 @@
     font-size: 14px;
   }
 }
+
+/* Personal portrait, using the source composition. */
+.name{font-size:18px;font-weight:var(--wt-regular);letter-spacing:0}.intro{height:auto;min-height:130px}.section{height:auto;padding-top:12px}.hero{aspect-ratio:640 / 430}.video{height:100%;top:0;object-position:50% 33%}.videoGradients{inset:0;width:100%;height:calc(100% + 2px);background:linear-gradient(180deg,transparent 45%,#000 100%),linear-gradient(90deg,#000 0%,transparent 12%,transparent 88%,#000 100%)}.tokenLine{margin-top:8px;gap:8px;color:var(--text-mid)}
+@media(max-width:560px){.name{font-size:16px}.identity{gap:10px}.hero{aspect-ratio:1.15}.intro{min-height:140px}.introText{max-width:460px;padding:0 10px}}
+
+.hero{aspect-ratio:640 / 420}.video{object-fit:cover;object-position:center 34%}.name{color:#e5e5e5}.introText{color:#919191}.tokenLine{color:#aaa}.section{padding-top:0}.intro{gap:18px;min-height:120px}
+
+.video{object-fit:contain;object-position:center top}

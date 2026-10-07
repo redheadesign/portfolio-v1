@@ -14,7 +14,7 @@ export type Lang = 'ru' | 'en'
 /** A value that has both a Russian and an English variant. */
 export type Loc<T = string> = { ru: T; en: T }
 
-export const LANGUAGE_STORAGE_KEY = 'darling-live:lang'
+export const LANGUAGE_STORAGE_KEY = 'redheadesign:lang'
 const DEFAULT_LANG: Lang = 'ru'
 
 type LangCtx = {
@@ -70,8 +70,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     description?.setAttribute(
       'content',
       lang === 'ru'
-        ? 'darling design — продуктовый дизайнер, главное направление AI.'
-        : 'darling design — product designer focused on AI, B2B, and fintech.',
+        ? 'Федор Светлов, продуктовый дизайнер. Финтех, B2B, дизайн-системы и AI.'
+        : 'Fedor Svetlov, product designer. Fintech, B2B, design systems and AI.',
     )
 
     try {

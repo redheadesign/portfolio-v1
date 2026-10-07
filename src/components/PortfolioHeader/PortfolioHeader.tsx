@@ -10,6 +10,7 @@ const tabs: { id: PortfolioTab; label: Loc }[] = [
   { id: 'home', label: { ru: 'Главная', en: 'Home' } },
   { id: 'explorations', label: { ru: 'Работы', en: 'Explorations' } },
   { id: 'work', label: { ru: 'Кейсы', en: 'Work' } },
+  { id: 'tools', label: { ru: 'Инструменты', en: 'Tools' } },
   { id: 'about', label: { ru: 'Обо мне', en: 'About' } },
 ]
 
